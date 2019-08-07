@@ -23,4 +23,4 @@
 * Document does not have a meta description,Descriptions can be displayed in Google's search results. High-quality, unique descriptions can make results more relevant to search users and can increase the app search traffic.
 
 ***
-* There is also a learn.json file who takes 2 seconds to load but actually is missing . 
+* There is also a learn.json ajax call who takes 2 seconds  but actually it is missing . 
