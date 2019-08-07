@@ -1,1 +1,1 @@
-Welcome to the todoList wiki!
+Welcome to the todoList!
