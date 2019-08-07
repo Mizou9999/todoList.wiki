@@ -24,3 +24,7 @@
 
 ***
 * There is also a learn.json ajax call who takes 2 seconds  but actually it is missing . 
+
+***
+
+**competitor site:**  
