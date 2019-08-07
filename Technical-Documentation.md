@@ -5,7 +5,9 @@ the application use MVC (Model-View-Controller) architecture. which separate the
 
 -**View:** display data using model to the user and also enables them to modify the data.
 
--**Controller:** display data using model to the user and also enables them to modify the data.
+-**Controller:** display data using model to the user and also enables them to modify the data.   
+
+-- There is more details about every file in the documentation.js html file--
 
 
 
