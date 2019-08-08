@@ -1,3 +1,41 @@
+# Audit performance  
+By Using Whatruns extension  that read the source code of the website we find that http://todolistme.net/ use :  
+1. **widgets**:   
+* Facebook.
+* Google plus .
+* Twitter.   
+2. **Analytics**:   
+* Google analytics UA : a web analytics service which measure website traffic with a lot of other features .   
+ 
+3.**Webserver**:   
+* Apache : its an OpenSource cross-platform web-server software.   
+  
+4.**Fonts Script**:   
+* Google Fonts API : a directory of open source designer web  fonts . it serves the requested fonts to the web-pages in a compressed format that is supported by the client browser.   
+
+5.**Javascript library**:   
+* list JS:  a Javascript library used for adding search , sort, filter features to tables .  
+* jQuery: A fast and feature-rich Javascript library .its an event handling , animations , and ajax features .  
+* jQuery UI : a set of user interface interactions , effects, widgets,themes... built on top of jQuery library .  
+
+6.**Advertising**:( expand Audience reach )    
+* DoubleClick Ad Exchange(Adx)  
+* Google AdSense ( the Most Popular )   
+* Twitter Ads  
+*  Google Ads 
+*  Facebook Pixel.  
+
+6.**Fonts**:  
+* Abel  
+* Lucida Sans Unicode  
+* Lucida Grande  
+* Tahoma  
+* Garuda  
+* Verdana  
+* Sans Serif
+
+***
+
 ## Todo-list App performance
  -Using Google chrome Developer's tools we are able to measure and analyse the performance of our application and we can see its high but the Accessibility, best practice And SEO are not so , like in the image bellow 
 ![our app performance](https://i.imgur.com/HnwqaxL.jpg)   
