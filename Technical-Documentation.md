@@ -5,7 +5,7 @@ the application use MVC (Model-View-Controller) architecture. which separate the
 
 -**View:** display data using model to the user and also enables them to modify the data.
 
--**Controller:** display data using model to the user and also enables them to modify the data.   
+-**Controller:** A request handler. it handle the events or the users requests and render the view with the data in the model  
 
 -- There is more details about every file in the documentation.js html file--
 
